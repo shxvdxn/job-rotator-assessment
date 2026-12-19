@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jobs | Job Rotator</title><meta name="description" content="Search sample roles, rank them with the three-skill matcher and see where you would stand in line."><meta name="theme-color" content="#1b3a9a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b3a9a'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23e2a62f' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap hd">
+  <a class="brand" href="index.html" aria-label="Job Rotator home"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2.2" stroke-dasharray="60 18" stroke-linecap="round"/><path d="M23.500 7.500L26 11.500L21.500 11.500" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.500 24.500L6 20.500L10.500 20.500" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><rect x="11" y="13.500" width="10" height="7" rx="1.500" stroke="currentColor" stroke-width="2"/><path d="M13.500 13.500V12a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v1.500" stroke="currentColor" stroke-width="2"/></svg><span>Job Rotator</span></a>
+  <nav class="nav" id="nav" aria-label="Main"><a href="jobs.html" aria-current="page">Jobs</a><a href="index.html#employers">For Employers</a><a href="pricing.html">Pricing</a><a href="entrepreneurs.html">Entrepreneurs</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+  <div class="hd-actions">
+    <a class="btn btn-sm btn-ghost signin" href="signin.html">Sign in</a>
+    <a class="btn btn-sm btn-primary" href="signup.html">Get started</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</div></header>
+<main id="main">
+
+<section class="page-head"><div class="wrap">
+  <span class="eyebrow">Job board</span><h1>Everybody gets a turn.</h1>
+  <p>Search roles, pick up to three skills to rank them, and save the ones you like. <span class="sample">Sample listings for demonstration</span></p>
+</div></section>
+<section><div class="wrap">
+  <div class="toolbar">
+    <div class="tb-row">
+      <div class="field" style="margin:0"><label class="sr" for="q">Search</label><input class="input" id="q" type="search" placeholder="Job title, company or keyword"></div>
+      <div class="field" style="margin:0"><label class="sr" for="cat">Category</label><select class="select" id="cat"><option value="ALL">All categories</option></select></div>
+      <div class="field" style="margin:0"><label class="sr" for="type">Job type</label><select class="select" id="type"><option value="ALL">Any type</option></select></div>
+      <div class="row"><button class="toggle-chip" id="remote" aria-pressed="false" type="button">Remote only</button>
+        <button class="toggle-chip" id="savedOnly" aria-pressed="false" type="button">Saved <span id="savedN">0</span></button>
+        <label class="sr" for="sort">Sort</label><select class="select" id="sort" style="width:auto"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">A to Z</option></select></div>
+    </div>
+    <div class="matcher"><div class="matcher-h"><b>Three-skill matcher · pick up to 3 to rank roles that fit you</b>
+      <span class="row"><span class="tag" id="skillCount">0 of 3 chosen</span><button class="link-btn" id="clearSkills" type="button" hidden>Clear</button></span></div>
+      <div class="chips" id="chips"></div></div>
+  </div>
+  <p class="count" id="count" aria-live="polite">Loading roles…</p>
+  <div class="jobs"><div class="list" id="list" aria-label="Job listings"></div>
+    <aside class="detail" id="detail" aria-label="Selected role"></aside></div>
+</div></section>
+<div class="modal-bg" id="applyModal" role="dialog" aria-modal="true" aria-labelledby="amT"><div class="modal">
+  <div class="modal-h"><div><h3 id="amT">Join the line</h3><p id="applyFor" style="color:var(--muted);font-size:.92rem"></p></div><button class="x" id="closeModal" aria-label="Close">&times;</button></div>
+  <form id="applyForm" novalidate>
+    <div class="field"><label for="an">Full name</label><input class="input" id="an" autocomplete="name"></div>
+    <div class="field"><label for="ae">Email</label><input class="input" id="ae" type="email" autocomplete="email"></div>
+    <div class="field"><label for="ano">A short note <span>(optional)</span></label><textarea class="textarea" id="ano" rows="3" placeholder="Skills or shifts you can cover"></textarea></div>
+    <button class="btn btn-primary btn-block" type="submit">Join the line</button>
+    <p class="status" id="applyStatus" role="status" hidden>You're in line for this demo role. In production you would see your real place in line.</p>
+  </form></div></div>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div class="foot">
+    <div><a class="brand" href="index.html"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2.2" stroke-dasharray="60 18" stroke-linecap="round"/><path d="M23.500 7.500L26 11.500L21.500 11.500" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.500 24.500L6 20.500L10.500 20.500" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><rect x="11" y="13.500" width="10" height="7" rx="1.500" stroke="currentColor" stroke-width="2"/><path d="M13.500 13.500V12a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v1.500" stroke="currentColor" stroke-width="2"/></svg><span>Job Rotator</span></a>
+      <p style="margin-top:14px;max-width:22em;font-size:.95rem">Everyone should get a turn. Work is offered in order, to every person it fits.</p></div>
+    <div><h4>Job seekers</h4><ul><li><a href="jobs.html">Browse jobs</a></li><li><a href="pricing.html">Membership plans</a></li><li><a href="signup.html?role=worker">Create your profile</a></li></ul></div>
+    <div><h4>Employers</h4><ul><li><a href="index.html#employers">Request talent</a></li><li><a href="pricing.html#employers">Hiring plans</a></li><li><a href="signup.html?role=employer">Register your company</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="index.html#about">About</a></li><li><a href="entrepreneurs.html">Entrepreneurs</a></li><li><a href="index.html#contact">Contact</a></li></ul></div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 Job Rotator</span><span>Assessment prototype for the Web Developer position. Listings, names and prices are sample data.</span></div>
+</div></footer>
+<script src="js/data.js"></script><script src="js/app.js"></script>
+</body></html>

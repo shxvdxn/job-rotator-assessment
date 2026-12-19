@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Rotator | Take a number. Get your turn.</title><meta name="description" content="Job Rotator offers every opening to the next qualified person in line. Fair-order permanent, temporary and rotational staffing."><meta name="theme-color" content="#1b3a9a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b3a9a'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23e2a62f' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap hd">
+  <a class="brand" href="index.html" aria-label="Job Rotator home"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2.2" stroke-dasharray="60 18" stroke-linecap="round"/><path d="M23.500 7.500L26 11.500L21.500 11.500" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.500 24.500L6 20.500L10.500 20.500" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><rect x="11" y="13.500" width="10" height="7" rx="1.500" stroke="currentColor" stroke-width="2"/><path d="M13.500 13.500V12a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v1.500" stroke="currentColor" stroke-width="2"/></svg><span>Job Rotator</span></a>
+  <nav class="nav" id="nav" aria-label="Main"><a href="jobs.html">Jobs</a><a href="index.html#employers">For Employers</a><a href="pricing.html">Pricing</a><a href="entrepreneurs.html">Entrepreneurs</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+  <div class="hd-actions">
+    <a class="btn btn-sm btn-ghost signin" href="signin.html">Sign in</a>
+    <a class="btn btn-sm btn-primary" href="signup.html">Get started</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</div></header>
+<main id="main">
+
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <span class="eyebrow">Fair-order staffing</span>
+    <h1>Take a number.<br><em>Get your turn.</em></h1>
+    <p class="lead">Job Rotator offers every opening to the next qualified person in line. In order, never by favourites. Build one profile with up to three skills and join the line for every role that fits.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="signup.html?role=worker">I'm looking for work</a>
+      <a class="btn btn-ghost" href="index.html#employers">I'm hiring</a>
+    </div>
+    <div class="proof">
+      <div><strong>3</strong><span>skills per profile</span></div>
+      <div><strong>1 line</strong><span>same place on every plan</span></div>
+      <div><strong>Same day</strong><span>cover when staff are away</span></div>
+    </div>
+  </div>
+
+  <div class="board" aria-labelledby="shiftTitle">
+    <div class="board-top"><span class="live"><i></i> Now offering</span><span class="tag tag-gold">Interactive demo</span></div>
+    <h3 id="shiftTitle">Line Cook · Same-day cover</h3>
+    <p class="shift" id="shiftSub">Today 4:00–10:00 PM · $24/hr</p>
+    <div class="timer"><div class="timer-row"><span>Offer window (demo speed)</span><span id="timerClock" aria-live="off">0:12</span></div>
+      <div class="bar"><i id="timerFill"></i></div></div>
+    <ol class="queue" id="queue" aria-label="Line of members, in order" style="list-style:none;padding:0;margin:0;display:grid;gap:10px"></ol>
+    <p class="board-msg" id="boardMsg" aria-live="polite"></p>
+    <div class="board-ctl">
+      <button class="btn btn-gold" id="acceptBtn" type="button">Accept the shift</button>
+      <button class="btn btn-ghost" id="passBtn" type="button">Pass</button>
+      <button class="btn btn-ghost" id="resetBtn" type="button">Next opening</button>
+    </div>
+    <p class="board-note">Sample members. Try passing, or wait: a missed offer moves on by itself.</p>
+  </div>
+</div></section>
+
+<section class="section alt" id="how"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">How a turn works</span>
+    <h2>One line for workers and for the teams hiring them.</h2>
+    <p>No bidding, no jumping ahead. Every opening moves down the same line, so you always know where you stand.</p></div>
+  <div class="toggle" id="flowTabs" role="tablist" aria-label="Choose your view">
+    <button role="tab" aria-selected="true" data-k="seeker">If you are looking for work</button>
+    <button role="tab" aria-selected="false" data-k="employer">If you are hiring</button>
+  </div>
+  <ol class="flow" id="flow" style="list-style:none;padding:0;margin:26px 0 0"></ol>
+</div></section>
+
+<section class="section" id="who"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Everyone welcome</span>
+    <h2>Multiple talents. Multiple opportunities.</h2>
+    <p>Memberships are priced by stage of life, not by perks. Every plan gets the same place in line, and paying more never moves anyone up. <span class="sample" style="margin-left:4px">Sample prices, CAD</span></p></div>
+  <div class="aud"><article class="aud-card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.500 3 3 6 3s6-1.500 6-3v-5"/></svg></div><h3>Students and graduates</h3><p>Fit work around classes and build a first record of placements and references.</p><span class="price">Student plan · $5 / month</span></article><article class="aud-card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.400-9-9.200C1.800 8 4 5 7 5c2 0 3.400 1.100 5 3 1.600-1.900 3-3 5-3 3 0 5.200 3 4 6.800C19 16.600 12 21 12 21z"/></svg></div><h3>Parents returning to work</h3><p>Ease back in with part-time and rotating shifts that match the hours you have.</p><span class="price">Standard plan · $10 / month</span></article><article class="aud-card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Seniors, 60 and over</h3><p>Experience is in demand. Pick up shifts, cover or a new chapter on your terms.</p><span class="price">Senior plan · $5 / month</span></article><article class="aud-card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><h3>Volunteers</h3><p>Community and volunteer roles sit in the same fair line as paid work.</p><span class="price">Volunteer plan · Free</span></article><article class="aud-card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3"/></svg></div><h3>Fair-chance candidates</h3><p>Everyone starts in the same place in line. What you did before is not a head start for anyone else.</p><span class="price">Standard plan · $10 / month</span></article><article class="aud-card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><h3>People with many skills</h3><p>Most agencies match one person to one job. Here, up to three skills means three chances at every opening.</p><span class="price">Standard plan · $10 / month</span></article></div>
+</div></section>
+
+<section class="section alt" id="skills"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Try it</span>
+    <h2>Three skills, many doors.</h2>
+    <p>Choose up to three skills and see how many open roles you would be in line for. Then carry the same picks straight into the job board.</p></div>
+  <div class="picker">
+    <div><b>What can you do?</b>
+      <div class="chips" id="pickChips"></div>
+      <div class="slots"><span id="slots" style="display:flex;gap:6px"><i class="slot"></i><i class="slot"></i><i class="slot"></i></span><span id="slotText">0 of 3 skills chosen</span></div></div>
+    <div class="result" aria-live="polite">
+      <div class="big" id="pickCount">0</div><p id="pickLabel" style="font-weight:700">open roles in total</p>
+      <ul id="pickList"></ul>
+      <a class="btn btn-primary btn-block" id="pickGo" href="jobs.html">See my matches</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="section" id="roles"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Latest openings</span>
+    <h2>Roles open this week.</h2>
+    <p>Gold tags are rotational and same-day cover roles. <span class="sample">Sample listings for demonstration</span></p></div>
+  <div class="grid4" id="featured"></div>
+  <p style="margin-top:26px"><a class="btn btn-ghost" href="jobs.html">See all <span id="roleTotal">13</span> roles →</a></p>
+</div></section>
+
+<section class="section alt" id="employers"><div class="wrap split">
+  <div>
+    <span class="eyebrow">For employers</span>
+    <h2 style="font-size:clamp(2rem,3.6vw,2.9rem);margin:14px 0">Build the team your work needs, quickly.</h2>
+    <p class="lead" style="font-size:1.05rem">From one key hire to a rotating seasonal crew, we handle the search so you can run your business.</p>
+    <ul class="checks">
+      <li><span class="tick"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><div><strong>Find the right people</strong><span>We reach active and passive candidates through our network, job boards and referrals.</span></div></li>
+      <li><span class="tick"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><div><strong>Meet only good fits</strong><span>Skills checks, structured conversations and references before anyone reaches your desk.</span></div></li>
+      <li><span class="tick"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><div><strong>Cover for the days that surprise you</strong><span>Post same-day cover and it is offered to the best match, then the next, until it is filled.</span></div></li>
+    </ul>
+    <p style="color:var(--muted);font-size:.95rem">Registering and posting is free. <a href="pricing.html#employers" style="color:var(--blue);font-weight:700;text-decoration:underline">See hiring plans</a></p>
+  </div>
+  <div class="formcard">
+    <h3>Request talent</h3>
+    <p>Tell us who you need. A recruiter reviews your request, talks through the role, then sends a screened shortlist.</p>
+    <form data-demo="Request received for this demo. In production, a recruiter would reply by email." novalidate>
+      <div class="fgrid">
+        <div class="field"><label for="e-co">Company</label><input class="input" id="e-co" required autocomplete="organization"><span class="err"></span></div>
+        <div class="field"><label for="e-nm">Contact name</label><input class="input" id="e-nm" required autocomplete="name"><span class="err"></span></div>
+        <div class="field full"><label for="e-em">Work email</label><input class="input" id="e-em" type="email" required autocomplete="email"><span class="err"></span></div>
+        <div class="field"><label for="e-ro">Role needed</label><input class="input" id="e-ro" required placeholder="e.g. Line cook"><span class="err"></span></div>
+        <div class="field"><label for="e-hc">Headcount</label><input class="input" id="e-hc" type="number" min="1" value="1"></div>
+        <div class="field full"><label for="e-nt">Anything else? <span>(optional)</span></label><textarea class="textarea" id="e-nt" placeholder="Start date, schedule, must-have skills"></textarea></div>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit">Send request</button>
+      <p class="status" role="status" hidden></p>
+    </form>
+  </div>
+</div></section>
+
+<section class="section dark" id="about"><div class="wrap">
+  <div class="about-top">
+    <div><span class="eyebrow">About Job Rotator</span>
+      <h2 style="font-size:clamp(2.2rem,4vw,3.3rem);margin:14px 0 0">Everyone should get a turn.</h2>
+      <p>Job Rotator exists to connect talent with opportunity. We work alongside candidates and employers so every placement is a good fit, for the person and for the business.</p>
+      <p>Careers do not move in straight lines, and neither does work. We help people take their next step, and help teams flex when their needs change.</p></div>
+    <aside class="followup"><h3>Follow-up is how we work</h3>
+      <p style="font-size:.95rem">A good match is not finished at the offer. Following through builds trust, and trust is what a fair line runs on.</p>
+      <ul><li>We check in after every placement, with both sides.</li><li>We keep a record of each placement and reference.</li><li>We answer messages, and tell you early when something changes.</li></ul></aside>
+  </div>
+  <div class="vals"><article class="val"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.500c.700.700 1 1.500 1 2.500h6c0-1 .300-1.800 1-2.500A6 6 0 0 0 12 3z"/></svg></div><h3>Innovation</h3><p>We keep rethinking how people and work are matched, from the first search to the final follow-up.</p></article><article class="val"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div><h3>Commitment</h3><p>We stay with candidates and employers beyond the offer, because a placement is only good if it lasts.</p></article><article class="val"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Accountability</h3><p>We stand behind our recommendations and promises, and say so plainly when plans change.</p></article><article class="val"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.500 7.200L4 20l1-4.500A8 8 0 1 1 21 12z"/></svg></div><h3>Effective communication</h3><p>Clear, honest, timely updates at every step, so nobody is left wondering where things stand.</p></article></div>
+  <div class="leader"><div class="avatar" aria-hidden="true">SM</div>
+    <blockquote>Every placement we make is held to these four values.<small>Sandra Mittoo · Chief Executive Officer</small></blockquote>
+    <a class="btn btn-primary" href="#contact">Get in touch with the team</a></div>
+</div></section>
+
+<section class="section" id="contact"><div class="wrap">
+  <div class="sec-head" style="margin-bottom:30px"><span class="eyebrow">Contact</span><h2>Let's talk.</h2>
+    <p>Questions about a role, a partnership or our services? Send a note and the right person will get back to you.</p></div>
+  <div class="contact-grid">
+    <div class="formcard"><form data-demo="Message captured for this demo. In production it would go to the Job Rotator inbox." novalidate>
+      <div class="fgrid">
+        <div class="field"><label for="c-nm">Name</label><input class="input" id="c-nm" required autocomplete="name"><span class="err"></span></div>
+        <div class="field"><label for="c-em">Email</label><input class="input" id="c-em" type="email" required autocomplete="email"><span class="err"></span></div>
+        <div class="field full"><label for="c-ms">Message</label><textarea class="textarea" id="c-ms" required placeholder="How can we help?"></textarea><span class="err"></span></div>
+      </div>
+      <button class="btn btn-primary" type="submit">Send message</button>
+      <p class="status" role="status" hidden></p>
+    </form></div>
+    <div class="alerts"><span class="tag tag-gold" style="align-self:flex-start">Job alerts</span>
+      <h3>New roles in your inbox.</h3><p>Join the list for new openings and hiring news. No spam, and you can unsubscribe any time.</p>
+      <form data-demo="You're on the demo list. In production, alerts would start arriving by email." novalidate style="margin-top:auto">
+        <div class="field" style="margin-bottom:10px"><label for="a-em" class="sr">Email address</label><div class="row"><input class="input" id="a-em" type="email" required placeholder="you@example.com" style="flex:1;min-width:0"><button class="btn btn-gold" type="submit">Subscribe</button></div><span class="err" style="color:#ffb4ab"></span></div>
+        <p class="status" role="status" hidden></p>
+      </form>
+      <a href="jobs.html" style="font-weight:700;color:var(--gold)">Or browse open roles now →</a></div>
+  </div>
+  <div class="sponsor"><div><strong>Want to sponsor or advertise?</strong><p style="color:var(--muted);font-size:.93rem">Put your brand in front of people looking for work and the teams hiring them, and bring your own staff into the rotation.</p></div>
+    <a class="btn btn-ghost" href="pricing.html#sponsors">Sponsorship options</a></div>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="wrap"><div class="cta">
+  <div><span class="eyebrow">Your next move</span><h2 style="margin:12px 0 0">Ready for what comes next?</h2>
+    <p>Whether you are looking for work or looking for people, we are here to make the connection.</p></div>
+  <div class="row"><a class="btn btn-primary" href="signup.html?role=worker">Create your profile</a><a class="btn btn-ghost" href="signup.html?role=employer">Post an opening</a></div>
+</div></div></section>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div class="foot">
+    <div><a class="brand" href="index.html"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2.2" stroke-dasharray="60 18" stroke-linecap="round"/><path d="M23.500 7.500L26 11.500L21.500 11.500" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.500 24.500L6 20.500L10.500 20.500" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><rect x="11" y="13.500" width="10" height="7" rx="1.500" stroke="currentColor" stroke-width="2"/><path d="M13.500 13.500V12a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v1.500" stroke="currentColor" stroke-width="2"/></svg><span>Job Rotator</span></a>
+      <p style="margin-top:14px;max-width:22em;font-size:.95rem">Everyone should get a turn. Work is offered in order, to every person it fits.</p></div>
+    <div><h4>Job seekers</h4><ul><li><a href="jobs.html">Browse jobs</a></li><li><a href="pricing.html">Membership plans</a></li><li><a href="signup.html?role=worker">Create your profile</a></li></ul></div>
+    <div><h4>Employers</h4><ul><li><a href="index.html#employers">Request talent</a></li><li><a href="pricing.html#employers">Hiring plans</a></li><li><a href="signup.html?role=employer">Register your company</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="index.html#about">About</a></li><li><a href="entrepreneurs.html">Entrepreneurs</a></li><li><a href="index.html#contact">Contact</a></li></ul></div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 Job Rotator</span><span>Assessment prototype for the Web Developer position. Listings, names and prices are sample data.</span></div>
+</div></footer>
+<script src="js/data.js"></script><script src="js/app.js"></script>
+</body></html>

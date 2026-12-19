@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create an account | Job Rotator</title><meta name="description" content="Create a Job Rotator profile or register your company."><meta name="theme-color" content="#1b3a9a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b3a9a'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23e2a62f' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap hd">
+  <a class="brand" href="index.html" aria-label="Job Rotator home"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2.2" stroke-dasharray="60 18" stroke-linecap="round"/><path d="M23.500 7.500L26 11.500L21.500 11.500" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.500 24.500L6 20.500L10.500 20.500" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><rect x="11" y="13.500" width="10" height="7" rx="1.500" stroke="currentColor" stroke-width="2"/><path d="M13.500 13.500V12a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v1.500" stroke="currentColor" stroke-width="2"/></svg><span>Job Rotator</span></a>
+  <nav class="nav" id="nav" aria-label="Main"><a href="jobs.html">Jobs</a><a href="index.html#employers">For Employers</a><a href="pricing.html">Pricing</a><a href="entrepreneurs.html">Entrepreneurs</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+  <div class="hd-actions">
+    <a class="btn btn-sm btn-ghost signin" href="signin.html">Sign in</a>
+    <a class="btn btn-sm btn-primary" href="signup.html">Get started</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</div></header>
+<main id="main">
+
+<div class="auth"><div class="auth-form"><div class="auth-box">
+  <span class="tag">Get started</span><h1>Create an account</h1><p class="sub">Choose how you will use Job Rotator. It takes a few minutes.</p>
+  <div id="choices">
+    <button class="choice" type="button" data-role="worker" aria-pressed="false"><div class="ico" style="flex:none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><div><h3>I am looking for work</h3><p>Create a profile with up to three skills and your certificates. Join the line for every opening that fits.</p></div></button>
+    <button class="choice" type="button" data-role="employer" aria-pressed="false"><div class="ico" style="flex:none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><div><h3>I am hiring</h3><p>Register your company, post openings and get same-day cover when someone is away.</p></div></button>
+  </div>
+  <form id="suForm" data-demo="Demo only: accounts connect when the authentication service is added." novalidate hidden>
+    <div class="field"><label for="u-nm">Your name</label><input class="input" id="u-nm" required autocomplete="name"><span class="err"></span></div>
+    <div class="field"><label for="u-em">Email</label><input class="input" id="u-em" type="email" required autocomplete="email"><span class="err"></span></div>
+    <div class="field" id="coField" hidden><label for="u-co">Company</label><input class="input" id="u-co" autocomplete="organization"></div>
+    <div class="field" id="planField"><label for="u-pl">Plan</label><select class="select" id="u-pl"><option>Standard · $10 / month</option><option>Student · $5 / month</option><option>Senior · $5 / month</option><option>Volunteer · Free</option></select></div>
+    <button class="btn btn-primary btn-block" id="suBtn" type="submit">Create your profile</button><p class="status" role="status" hidden></p>
+  </form>
+  <p style="margin-top:22px;text-align:center;color:var(--muted)">Already have an account? <a href="signin.html" style="color:var(--blue);font-weight:700;text-decoration:underline">Sign in</a></p>
+</div></div><aside class="auth-side"><span class="eyebrow" style="color:var(--gold)">Offered in order</span><h2>Your turn is coming.</h2>
+  <p>One sign in for members, employers and the Job Rotator team. Every plan holds the same place in line.</p>
+  <div class="ticket now" style="color:var(--ink)"><div class="tno" aria-hidden="true">#1</div><div><h4>You're up next</h4><p>Line cook · Same-day cover</p></div><span class="state">Sample</span></div></aside></div>
+<script>
+(function(){
+  var form=document.getElementById('suForm'),choices=[].slice.call(document.querySelectorAll('.choice'));
+  function pick(r){
+    choices.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.role===r)});
+    form.hidden=false;
+    document.getElementById('coField').hidden=r!=='employer';
+    document.getElementById('planField').hidden=r==='employer';
+    document.getElementById('u-co').required=r==='employer';
+    document.getElementById('suBtn').textContent=r==='employer'?'Register your company':'Create your profile';
+  }
+  choices.forEach(function(c){c.addEventListener('click',function(){pick(c.dataset.role)})});
+  var p=new URLSearchParams(location.search).get('role'); if(p==='worker'||p==='employer') pick(p);
+})();
+</script>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div class="foot">
+    <div><a class="brand" href="index.html"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2.2" stroke-dasharray="60 18" stroke-linecap="round"/><path d="M23.500 7.500L26 11.500L21.500 11.500" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.500 24.500L6 20.500L10.500 20.500" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><rect x="11" y="13.500" width="10" height="7" rx="1.500" stroke="currentColor" stroke-width="2"/><path d="M13.500 13.500V12a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v1.500" stroke="currentColor" stroke-width="2"/></svg><span>Job Rotator</span></a>
+      <p style="margin-top:14px;max-width:22em;font-size:.95rem">Everyone should get a turn. Work is offered in order, to every person it fits.</p></div>
+    <div><h4>Job seekers</h4><ul><li><a href="jobs.html">Browse jobs</a></li><li><a href="pricing.html">Membership plans</a></li><li><a href="signup.html?role=worker">Create your profile</a></li></ul></div>
+    <div><h4>Employers</h4><ul><li><a href="index.html#employers">Request talent</a></li><li><a href="pricing.html#employers">Hiring plans</a></li><li><a href="signup.html?role=employer">Register your company</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="index.html#about">About</a></li><li><a href="entrepreneurs.html">Entrepreneurs</a></li><li><a href="index.html#contact">Contact</a></li></ul></div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 Job Rotator</span><span>Assessment prototype for the Web Developer position. Listings, names and prices are sample data.</span></div>
+</div></footer>
+<script src="js/data.js"></script><script src="js/app.js"></script>
+</body></html>

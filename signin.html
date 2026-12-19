@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign in | Job Rotator</title><meta name="description" content="Sign in to Job Rotator."><meta name="theme-color" content="#1b3a9a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b3a9a'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23e2a62f' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap hd">
+  <a class="brand" href="index.html" aria-label="Job Rotator home"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2.2" stroke-dasharray="60 18" stroke-linecap="round"/><path d="M23.500 7.500L26 11.500L21.500 11.500" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.500 24.500L6 20.500L10.500 20.500" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><rect x="11" y="13.500" width="10" height="7" rx="1.500" stroke="currentColor" stroke-width="2"/><path d="M13.500 13.500V12a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v1.500" stroke="currentColor" stroke-width="2"/></svg><span>Job Rotator</span></a>
+  <nav class="nav" id="nav" aria-label="Main"><a href="jobs.html">Jobs</a><a href="index.html#employers">For Employers</a><a href="pricing.html">Pricing</a><a href="entrepreneurs.html">Entrepreneurs</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+  <div class="hd-actions">
+    <a class="btn btn-sm btn-ghost signin" href="signin.html">Sign in</a>
+    <a class="btn btn-sm btn-primary" href="signup.html">Get started</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</div></header>
+<main id="main">
+
+<div class="auth"><div class="auth-form"><div class="auth-box">
+  <span class="tag">Welcome back</span><h1>Sign in</h1><p class="sub">Use your email, or continue with Apple or Google.</p>
+  <div class="two"><button class="btn btn-ghost" type="button" onclick="toast('Apple sign-in will work once authentication is connected.')">Apple</button>
+    <button class="btn btn-ghost" type="button" onclick="toast('Google sign-in will work once authentication is connected.')">Google</button></div>
+  <div class="divider">or</div>
+  <form data-demo="Demo only: sign-in connects when the authentication service is added." novalidate>
+    <div class="field"><label for="s-em">Email address</label><input class="input" id="s-em" type="email" required autocomplete="email" placeholder="Enter your email address"><span class="err"></span></div>
+    <button class="btn btn-primary btn-block" type="submit">Continue</button><p class="status" role="status" hidden></p>
+  </form>
+  <p style="margin-top:22px;text-align:center;color:var(--muted)">New to Job Rotator? <a href="signup.html" style="color:var(--blue);font-weight:700;text-decoration:underline">Create an account</a></p>
+</div></div><aside class="auth-side"><span class="eyebrow" style="color:var(--gold)">Offered in order</span><h2>Your turn is coming.</h2>
+  <p>One sign in for members, employers and the Job Rotator team. Every plan holds the same place in line.</p>
+  <div class="ticket now" style="color:var(--ink)"><div class="tno" aria-hidden="true">#1</div><div><h4>You're up next</h4><p>Line cook · Same-day cover</p></div><span class="state">Sample</span></div></aside></div>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div class="foot">
+    <div><a class="brand" href="index.html"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2.2" stroke-dasharray="60 18" stroke-linecap="round"/><path d="M23.500 7.500L26 11.500L21.500 11.500" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.500 24.500L6 20.500L10.500 20.500" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><rect x="11" y="13.500" width="10" height="7" rx="1.500" stroke="currentColor" stroke-width="2"/><path d="M13.500 13.500V12a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v1.500" stroke="currentColor" stroke-width="2"/></svg><span>Job Rotator</span></a>
+      <p style="margin-top:14px;max-width:22em;font-size:.95rem">Everyone should get a turn. Work is offered in order, to every person it fits.</p></div>
+    <div><h4>Job seekers</h4><ul><li><a href="jobs.html">Browse jobs</a></li><li><a href="pricing.html">Membership plans</a></li><li><a href="signup.html?role=worker">Create your profile</a></li></ul></div>
+    <div><h4>Employers</h4><ul><li><a href="index.html#employers">Request talent</a></li><li><a href="pricing.html#employers">Hiring plans</a></li><li><a href="signup.html?role=employer">Register your company</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="index.html#about">About</a></li><li><a href="entrepreneurs.html">Entrepreneurs</a></li><li><a href="index.html#contact">Contact</a></li></ul></div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 Job Rotator</span><span>Assessment prototype for the Web Developer position. Listings, names and prices are sample data.</span></div>
+</div></footer>
+<script src="js/data.js"></script><script src="js/app.js"></script>
+</body></html>
